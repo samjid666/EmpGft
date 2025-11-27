@@ -1,0 +1,128 @@
+{
+  "gifts": [
+    {
+      "id": "1",
+      "name": "Wireless Headphones",
+      "description": "Premium noise-cancelling wireless headphones",
+      "image": "/images/headphones.svg",
+      "category": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Coffee Maker",
+      "description": "Automatic coffee maker with timer",
+      "image": "/images/coffee-maker.svg",
+      "category": "Appliances"
+    },
+    {
+      "id": "3",
+      "name": "Desk Lamp",
+      "description": "LED desk lamp with adjustable brightness",
+      "image": "/images/desk-lamp.svg",
+      "category": "Office"
+    },
+    {
+      "id": "4",
+      "name": "Portable Charger",
+      "description": "20000mAh portable power bank",
+      "image": "/images/power-bank.svg",
+      "category": "Electronics"
+    },
+    {
+      "id": "5",
+      "name": "Water Bottle",
+      "description": "Insulated stainless steel water bottle",
+      "image": "/images/water-bottle.svg",
+      "category": "Accessories"
+    },
+    {
+      "id": "6",
+      "name": "Mouse Pad",
+      "description": "Large ergonomic mouse pad",
+      "image": "/images/mouse-pad.svg",
+      "category": "Office"
+    },
+    {
+      "id": "7",
+      "name": "Bluetooth Speaker",
+      "description": "Portable waterproof Bluetooth speaker",
+      "image": "/images/bluetooth-speaker.svg",
+      "category": "Electronics"
+    },
+    {
+      "id": "8",
+      "name": "Desk Organizer",
+      "description": "Wooden desk organizer with multiple compartments",
+      "image": "/images/organizer.svg",
+      "category": "Office"
+    }
+  ],
+  "employees": [
+    {
+      "id": "1",
+      "username": "john.doe",
+      "password": "emp123",
+      "name": "John Doe",
+      "email": "john@company.com",
+      "department": "Engineering",
+      "phone": "5551234567",
+      "designation": "Senior Associate",
+      "selectedGifts": [],
+      "registeredAt": "2025-01-10T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "username": "jane.smith",
+      "password": "emp123",
+      "name": "Jane Smith",
+      "email": "jane@company.com",
+      "department": "Marketing",
+      "phone": "5552234567",
+      "designation": "Manager",
+      "selectedGifts": [
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "3",
+      "username": "mike.johnson",
+      "password": "emp123",
+      "name": "Mike Johnson",
+      "email": "mike@company.com",
+      "department": "Sales",
+      "phone": "5553234567",
+      "designation": "Lead",
+      "selectedGifts": []
+    },
+    {
+      "id": "4",
+      "username": "sarah.williams",
+      "password": "emp123",
+      "name": "Sarah Williams",
+      "email": "sarah@company.com",
+      "department": "HR",
+      "phone": "5554234567",
+      "designation": "Senior Manager",
+      "selectedGifts": [
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "5",
+      "username": "alex.brown",
+      "password": "emp123",
+      "name": "Alex Brown",
+      "email": "alex@company.com",
+      "department": "Engineering",
+      "phone": "5555234567",
+      "designation": "Associate",
+      "selectedGifts": [
+        1
+      ]
+    }
+  ]
+}
